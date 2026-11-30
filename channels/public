@@ -4212,19 +4212,14 @@
           "branches": [
             "eu"
           ],
-          "definition": "07c31c20d1faaaf41d4ded9928f3b975"
+          "definition": "23707bcd95d83e368d36ab6ef40b38e0"
         },
         {
           "branches": [
-            "kr"
-          ],
-          "definition": "5934b8d58265bb9f3e4bb87ee96ba22f"
-        },
-        {
-          "branches": [
+            "kr",
             "us"
           ],
-          "definition": "23707bcd95d83e368d36ab6ef40b38e0"
+          "definition": "d28f9a1a0a4d82dda83111a18325d69e"
         }
       ],
       "infrastructure": false,
