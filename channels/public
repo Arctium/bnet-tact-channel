@@ -6091,6 +6091,22 @@
         }
       ],
       "infrastructure": false,
+      "preloads": [
+        {
+          "branches": [
+            "cn"
+          ],
+          "definition": "1e8ed84c3995284997c626dcfa754cce"
+        },
+        {
+          "branches": [
+            "eu",
+            "kr",
+            "us"
+          ],
+          "definition": "6688fb26a83c1d5f8a350c635cc56522"
+        }
+      ],
       "product": "fenris",
       "variant": "fenris"
     },
