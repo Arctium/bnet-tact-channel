@@ -6965,24 +6965,14 @@
         {
           "branches": [
             "android_amazon",
-            "android_google",
-            "android_onestore",
-            "ios"
-          ],
-          "definition": "b48d211b95841ac5aa84bcf3254c9012"
-        },
-        {
-          "branches": [
             "android_cn",
             "android_cn_dashen",
-            "android_cn_huawei"
-          ],
-          "definition": "c294c0c8c0bd0fdb8a21106c9f33bbcb"
-        },
-        {
-          "branches": [
+            "android_cn_huawei",
+            "android_google",
+            "android_onestore",
             "cn",
             "eu",
+            "ios_cn",
             "kr",
             "us"
           ],
@@ -6990,9 +6980,9 @@
         },
         {
           "branches": [
-            "ios_cn"
+            "ios"
           ],
-          "definition": "1b4df7ecd20b034a5d83faa19e17a55d"
+          "definition": "b48d211b95841ac5aa84bcf3254c9012"
         }
       ],
       "infrastructure": false,
