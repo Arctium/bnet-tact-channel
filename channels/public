@@ -6972,17 +6972,12 @@
             "android_onestore",
             "cn",
             "eu",
+            "ios",
             "ios_cn",
             "kr",
             "us"
           ],
           "definition": "a32f601a486eb97b9ddbbfd7930bc0f1"
-        },
-        {
-          "branches": [
-            "ios"
-          ],
-          "definition": "b48d211b95841ac5aa84bcf3254c9012"
         }
       ],
       "infrastructure": false,
