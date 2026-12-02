@@ -612,20 +612,10 @@
             "kr",
             "us"
           ],
-          "definition": "cf0bcc7158d61fe94e491bdc7410711c"
+          "definition": "ad7c78287a9319cf5451bde8511b390b"
         }
       ],
       "infrastructure": false,
-      "preloads": [
-        {
-          "branches": [
-            "eu",
-            "kr",
-            "us"
-          ],
-          "definition": "bcac68bfbe33fcf071a412717d83c8cb"
-        }
-      ],
       "product": "auks",
       "variant": "auks"
     },
