@@ -8996,7 +8996,6 @@
         {
           "branches": [
             "cn",
-            "eu",
             "kr",
             "sg",
             "tw",
@@ -9006,9 +9005,10 @@
         },
         {
           "branches": [
+            "eu",
             "us"
           ],
-          "definition": "71e8e0aff00f38f10e2c87964f2d6edc"
+          "definition": "a05b78f40da96bcf9c548f221c6ea679"
         }
       ],
       "infrastructure": false,
