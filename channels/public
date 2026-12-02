@@ -8492,6 +8492,13 @@
             "macos-10.12"
           ],
           "definition": "198c4a8a7859689b41ed2389a8e9574e"
+        },
+        {
+          "branches": [
+            "windows-10.0-32bit",
+            "windows-8.1"
+          ],
+          "definition": "b9077cf503b17798afaad3837e3b2b54"
         }
       ],
       "infrastructure": false,
