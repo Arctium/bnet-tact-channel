@@ -8999,18 +8999,6 @@
         }
       ],
       "infrastructure": false,
-      "preloads": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "kr",
-            "tw",
-            "us"
-          ],
-          "definition": "afe6f3cf43e6d34cf9e47ee71f981e16"
-        }
-      ],
       "product": "wow",
       "variant": "wow"
     },
