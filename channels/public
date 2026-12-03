@@ -6991,20 +6991,6 @@
       "builds": [
         {
           "branches": [
-            "cn",
-            "us"
-          ],
-          "definition": "efcfb700ece07c174d312c98b526d377"
-        }
-      ],
-      "infrastructure": false,
-      "product": "hs",
-      "variant": "hse1"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
             "android_amazon",
             "android_google",
             "android_onestore",
