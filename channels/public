@@ -7996,7 +7996,12 @@
       "builds": [
         {
           "branches": [
-            "cn",
+            "cn"
+          ],
+          "definition": "267b20d3e7e138bac84c83e65d19af87"
+        },
+        {
+          "branches": [
             "eu",
             "kr",
             "us"
