@@ -4210,21 +4210,16 @@
       "builds": [
         {
           "branches": [
-            "eu"
+            "eu",
+            "us"
           ],
-          "definition": "8e98ec05e45e24088d9011bff78e2f35"
+          "definition": "40e6259f3ed3fd72b4c61ad84ee1e107"
         },
         {
           "branches": [
             "kr"
           ],
           "definition": "d28f9a1a0a4d82dda83111a18325d69e"
-        },
-        {
-          "branches": [
-            "us"
-          ],
-          "definition": "40e6259f3ed3fd72b4c61ad84ee1e107"
         }
       ],
       "infrastructure": false,
