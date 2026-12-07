@@ -9452,68 +9452,6 @@
       "builds": [
         {
           "branches": [
-            "cn",
-            "eu",
-            "us"
-          ],
-          "definition": "5fedb00b7dcfa25c8d0726f4957a4980"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv10"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "kr",
-            "tw",
-            "us"
-          ],
-          "definition": "83996ecd50e42039c47efffce0e6fa73"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv7"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "us"
-          ],
-          "definition": "f105219e46ca1a2e0aad49225b76bbe9"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv8"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "us"
-          ],
-          "definition": "caf3b3927be274143e1db892a0aed542"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv9"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
             "eu",
             "kr",
             "tw",
