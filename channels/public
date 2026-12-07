@@ -9467,23 +9467,6 @@
       "builds": [
         {
           "branches": [
-            "cn",
-            "eu",
-            "kr",
-            "tw",
-            "us"
-          ],
-          "definition": "7c19d1d068723c4a23cb0df5640e9115"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv5"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
             "eu",
             "kr",
             "tw",
