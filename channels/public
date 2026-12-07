@@ -9473,40 +9473,6 @@
             "tw",
             "us"
           ],
-          "definition": "498bfdc0afb8ce92cc5a1cf2cb42ed2f"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv3"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "kr",
-            "tw",
-            "us"
-          ],
-          "definition": "ebe0050bc3829bb67549caab91d49d93"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv4"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "kr",
-            "tw",
-            "us"
-          ],
           "definition": "7c19d1d068723c4a23cb0df5640e9115"
         }
       ],
