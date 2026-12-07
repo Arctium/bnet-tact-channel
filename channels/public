@@ -242,7 +242,7 @@
             "kr",
             "us"
           ],
-          "definition": "8fa4abbd18e133575ad38bb5d0f56bca"
+          "definition": "18028ab2e519b4eaaf0590309a8acd71"
         }
       ],
       "infrastructure": false,
@@ -9447,25 +9447,6 @@
       "infrastructure": false,
       "product": "wow",
       "variant": "wowt"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "kr",
-            "sg",
-            "tw",
-            "us",
-            "xx"
-          ],
-          "definition": "c018477a24e6bbd0737aad6458cefffe"
-        }
-      ],
-      "infrastructure": false,
-      "product": "wow",
-      "variant": "wowv"
     },
     {
       "builds": [
