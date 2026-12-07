@@ -4210,8 +4210,7 @@
       "builds": [
         {
           "branches": [
-            "eu",
-            "us"
+            "eu"
           ],
           "definition": "b3cc7d809166276d487d2950be9c9951"
         },
@@ -4220,6 +4219,12 @@
             "kr"
           ],
           "definition": "0631d9804b3b792af397ad6efe103f42"
+        },
+        {
+          "branches": [
+            "us"
+          ],
+          "definition": "b739c7b4e25452c8c6fd42e06dfa94fd"
         }
       ],
       "infrastructure": false,
