@@ -7717,17 +7717,6 @@
         }
       ],
       "infrastructure": false,
-      "preloads": [
-        {
-          "branches": [
-            "cn",
-            "eu",
-            "kr",
-            "us"
-          ],
-          "definition": "1136f5e81d5cc6cec81542043fde4bc5"
-        }
-      ],
       "product": "ovw",
       "variant": "pro"
     },
