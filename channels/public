@@ -6903,17 +6903,17 @@
         {
           "branches": [
             "eu",
-            "kr",
-            "tw"
-          ],
-          "definition": "c752bb71adaebe2097cf293e5e2e5fd9"
-        },
-        {
-          "branches": [
             "sg",
             "us"
           ],
           "definition": "04592191a3a20b65083560cd4a03b26d"
+        },
+        {
+          "branches": [
+            "kr",
+            "tw"
+          ],
+          "definition": "c752bb71adaebe2097cf293e5e2e5fd9"
         }
       ],
       "infrastructure": false,
