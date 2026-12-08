@@ -7699,7 +7699,7 @@
           "branches": [
             "cn"
           ],
-          "definition": "3e7ac36882dfdd019e232e3bff0965eb"
+          "definition": "0b89c89000be0f9e9e55fa8545e7ccff"
         },
         {
           "branches": [
@@ -7707,13 +7707,13 @@
             "kr",
             "us"
           ],
-          "definition": "7e2352a18b4eccf5d2ba2bb3dddced2c"
+          "definition": "b1e03302000015959616b8642fc6346a"
         },
         {
           "branches": [
             "nexon"
           ],
-          "definition": "6cfba639ed36654b5f1394ca26521df6"
+          "definition": "1aa253946144e3f03801d6f11bb4de2d"
         }
       ],
       "infrastructure": false,
