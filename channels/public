@@ -2061,9 +2061,10 @@
       "builds": [
         {
           "branches": [
-            "eu"
+            "eu",
+            "us"
           ],
-          "definition": "998c4265ee036836e006ebc2852812dc"
+          "definition": "e1ad609ac0bf0f6e1381b5e10b1c9da4"
         }
       ],
       "infrastructure": false,
