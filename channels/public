@@ -8979,7 +8979,6 @@
         {
           "branches": [
             "cn",
-            "eu",
             "kr",
             "sg",
             "tw",
@@ -8987,6 +8986,12 @@
             "xx"
           ],
           "definition": "46d6175f1f80445437f29ad9bf1d6150"
+        },
+        {
+          "branches": [
+            "eu"
+          ],
+          "definition": "5b451a6538701d1a1c485778952f2fa9"
         }
       ],
       "infrastructure": false,
