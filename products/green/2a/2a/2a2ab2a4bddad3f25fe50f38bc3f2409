@@ -1,0 +1,1 @@
+{"hosts":[{"host":"http://blzddist1-a.akamaihd.net?maxhosts=3"},{"host":"http://blzddistkr1-a.akamaihd.net?maxhosts=3"},{"host":"http://blizzard.nefficient.co.kr?maxhosts=3"},{"host":"https://blzddist1-a.akamaihd.net?maxhosts=3&fallback=1"},{"host":"https://blzddistkr1-a.akamaihd.net?maxhosts=3&fallback=1"}]}
