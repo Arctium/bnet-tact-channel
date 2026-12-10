@@ -7980,7 +7980,7 @@
           "branches": [
             "cn"
           ],
-          "definition": "f5d5a24ab1b3135dfd992934012f0285"
+          "definition": "5d369618eb5fd2d91e23aa9d42246cae"
         },
         {
           "branches": [
@@ -7988,7 +7988,7 @@
             "kr",
             "us"
           ],
-          "definition": "ed67204bb037c1db24897136825a308d"
+          "definition": "ecb41c7d8492685d79d6f9cbfc33f261"
         }
       ],
       "infrastructure": false,
@@ -8004,7 +8004,7 @@
             "kr",
             "us"
           ],
-          "definition": "a98acb9744490bd392b92e0992a5118a"
+          "definition": "cba61b768cdc8c7207652967f21e6901"
         }
       ],
       "infrastructure": false,
