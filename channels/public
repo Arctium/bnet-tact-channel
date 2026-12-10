@@ -8980,17 +8980,12 @@
         {
           "branches": [
             "cn",
+            "eu",
             "kr",
             "sg",
             "tw",
             "us",
             "xx"
-          ],
-          "definition": "46d6175f1f80445437f29ad9bf1d6150"
-        },
-        {
-          "branches": [
-            "eu"
           ],
           "definition": "9feefe13abb532d52afc8ddf43d48fb1"
         }
