@@ -7054,12 +7054,7 @@
       "builds": [
         {
           "branches": [
-            "eu"
-          ],
-          "definition": "9a4bb292b5b5b3c52894266641090016"
-        },
-        {
-          "branches": [
+            "eu",
             "us"
           ],
           "definition": "d4f2d99dc73e35d74bc58d02178659bf"
