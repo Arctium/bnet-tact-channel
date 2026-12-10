@@ -2262,15 +2262,10 @@
         {
           "branches": [
             "eu",
-            "kr"
-          ],
-          "definition": "5bab26099a440159d36d776e7aa958de"
-        },
-        {
-          "branches": [
+            "kr",
             "us"
           ],
-          "definition": "c5162fc1dd448276fc4441850b5cbd1f"
+          "definition": "1b81c015e7ca363333db14cb8162b6a6"
         }
       ],
       "infrastructure": false,
@@ -2283,7 +2278,7 @@
           "branches": [
             "us"
           ],
-          "definition": "778d930bfc332bd4aa062b8020c096c5"
+          "definition": "3d081118780b781ad6550cf01f246348"
         }
       ],
       "infrastructure": false,
