@@ -8335,6 +8335,21 @@
       "builds": [
         {
           "branches": [
+            "eu",
+            "kr",
+            "us"
+          ],
+          "definition": "f31ee556a86a6c255bcbfbe9d54d68bc"
+        }
+      ],
+      "infrastructure": false,
+      "product": "ovw",
+      "variant": "prott"
+    },
+    {
+      "builds": [
+        {
+          "branches": [
             "us"
           ],
           "definition": "74e8e6db771b688ed02ea456e01d5e85"
