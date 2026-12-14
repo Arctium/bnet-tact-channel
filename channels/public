@@ -9463,6 +9463,19 @@
           "branches": [
             "us"
           ],
+          "definition": "55f2380cb0e12186e6debbb6c4d48f5e"
+        }
+      ],
+      "infrastructure": false,
+      "product": "wow",
+      "variant": "wowv2"
+    },
+    {
+      "builds": [
+        {
+          "branches": [
+            "us"
+          ],
           "definition": "c0dc744434006b7f614dc7ded9d73428"
         }
       ],
