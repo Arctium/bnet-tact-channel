@@ -6974,6 +6974,32 @@
       "builds": [
         {
           "branches": [
+            "us"
+          ],
+          "definition": "03f5df9c7ef0951084b6f36d4f91f210"
+        }
+      ],
+      "infrastructure": false,
+      "product": "hs",
+      "variant": "hse1"
+    },
+    {
+      "builds": [
+        {
+          "branches": [
+            "us"
+          ],
+          "definition": "2048f26eb3a9b1d0690651cfd3ce53b7"
+        }
+      ],
+      "infrastructure": false,
+      "product": "hs",
+      "variant": "hsrc"
+    },
+    {
+      "builds": [
+        {
+          "branches": [
             "eu",
             "kr",
             "us"
