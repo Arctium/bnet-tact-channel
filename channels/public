@@ -6974,35 +6974,6 @@
       "builds": [
         {
           "branches": [
-            "android_amazon",
-            "android_google",
-            "android_onestore",
-            "eu",
-            "ios",
-            "kr",
-            "us"
-          ],
-          "definition": "4831f2f63b2c1ada894d4bb362ab3265"
-        },
-        {
-          "branches": [
-            "android_cn",
-            "android_cn_dashen",
-            "android_cn_huawei",
-            "cn",
-            "ios_cn"
-          ],
-          "definition": "66b16d2d1460bd1c7ff06442bbb88694"
-        }
-      ],
-      "infrastructure": false,
-      "product": "hs",
-      "variant": "hsrc"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
             "eu",
             "kr",
             "us"
