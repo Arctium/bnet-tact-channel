@@ -6080,7 +6080,7 @@
           "branches": [
             "cn"
           ],
-          "definition": "c4110ae9e3133c2c48b5dd559e2c4693"
+          "definition": "170bf26ae7c73415c7e07ed0a33862ba"
         },
         {
           "branches": [
@@ -6088,7 +6088,7 @@
             "kr",
             "us"
           ],
-          "definition": "c37cf28ee4461de4a38e04ffc1b2cda0"
+          "definition": "51ff02019b262204ae1d6149d924d6ce"
         }
       ],
       "infrastructure": false,
