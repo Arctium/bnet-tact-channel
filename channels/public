@@ -6974,24 +6974,6 @@
       "builds": [
         {
           "branches": [
-            "android_cn",
-            "android_cn_dashen",
-            "android_cn_huawei",
-            "cn",
-            "ios_cn",
-            "us"
-          ],
-          "definition": "403a965a510af14794b3570e10c63e3c"
-        }
-      ],
-      "infrastructure": false,
-      "product": "hs",
-      "variant": "hsdev"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
             "android_amazon",
             "android_google",
             "android_onestore",
