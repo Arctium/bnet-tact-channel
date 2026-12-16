@@ -6976,6 +6976,19 @@
           "branches": [
             "us"
           ],
+          "definition": "e47e4f8ef30683df1696e7ac51683b93"
+        }
+      ],
+      "infrastructure": false,
+      "product": "hs",
+      "variant": "hsdev"
+    },
+    {
+      "builds": [
+        {
+          "branches": [
+            "us"
+          ],
           "definition": "03f5df9c7ef0951084b6f36d4f91f210"
         }
       ],
