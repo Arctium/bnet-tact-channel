@@ -6129,19 +6129,6 @@
           "branches": [
             "us"
           ],
-          "definition": "65ae8a8cc4b55a7641e34430ec8a6ed8"
-        }
-      ],
-      "infrastructure": false,
-      "product": "fenris",
-      "variant": "fenrise"
-    },
-    {
-      "builds": [
-        {
-          "branches": [
-            "us"
-          ],
           "definition": "41244963924458755b6f55143ea0b05d"
         }
       ],
